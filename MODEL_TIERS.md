@@ -38,8 +38,6 @@ A user who says **must stay frontier** is only offered tier 1, **good enough** t
 | DeepSeek V4 Flash | mid | 2 | 2 | 2 | 2 | 2 | 2 |
 | DeepSeek V4.1 Flash | small | 3 | 2 | 3 | 3 | 3 | 3 |
 | gpt-oss-120b on Groq | flagship | 1 | 1 | 1 | 1 | 1 | 1 |
-| Llama 3.3 70B on Groq | mid | 2 | 2 | 2 | 2 | 2 | 2 |
-| Llama 3.1 8B on Groq | small | 3 | 2 | 3 | 3 | 3 | 3 |
 
 ## Where I had to use judgment
 - Tiers are uniform per size class. That is a simplification: some mid models beat older flagships on specific tasks. Run your own eval before acting on a recommendation.

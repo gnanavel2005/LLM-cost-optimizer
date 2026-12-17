@@ -378,9 +378,9 @@ export const MODELS: Model[] = [
     "provider": "Groq (open-weight)",
     "name": "gpt-oss-120b on Groq",
     "size": "flagship",
-    "inputPer1M": 0.15,
-    "outputPer1M": 0.6,
-    "cacheReadMult": 0.5,
+    "inputPer1M": 0.33,
+    "outputPer1M": 0.71,
+    "cacheReadMult": 0.515,
     "batchDiscount": 0.5,
     "tiers": {
       "chat": 1,
@@ -393,50 +393,6 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://groq.com/pricing",
     "checkedOn": "2026-12-15",
     "verified": false,
-    "note": "Open-weight model hosted by Groq. Cached input at half price."
-  },
-  {
-    "id": "groq-llama-3-3-70b",
-    "provider": "Groq (open-weight)",
-    "name": "Llama 3.3 70B on Groq",
-    "size": "mid",
-    "inputPer1M": 0.59,
-    "outputPer1M": 0.79,
-    "cacheReadMult": 1.0,
-    "batchDiscount": 0.5,
-    "tiers": {
-      "chat": 2,
-      "classification": 2,
-      "summarisation": 2,
-      "code": 2,
-      "rag": 2,
-      "agentic": 2
-    },
-    "pricingUrl": "https://groq.com/pricing",
-    "checkedOn": "2026-12-15",
-    "verified": false,
-    "note": "Some sources list Llama on Groq as enterprise-only now: verify."
-  },
-  {
-    "id": "groq-llama-3-1-8b",
-    "provider": "Groq (open-weight)",
-    "name": "Llama 3.1 8B on Groq",
-    "size": "small",
-    "inputPer1M": 0.05,
-    "outputPer1M": 0.08,
-    "cacheReadMult": 1.0,
-    "batchDiscount": 0.5,
-    "tiers": {
-      "chat": 3,
-      "classification": 2,
-      "summarisation": 3,
-      "code": 3,
-      "rag": 3,
-      "agentic": 3
-    },
-    "pricingUrl": "https://groq.com/pricing",
-    "checkedOn": "2026-12-15",
-    "verified": false,
-    "note": "Some sources list this as enterprise-only now: verify."
+    "note": "Open-weight model hosted by Groq."
   }
 ];

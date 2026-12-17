@@ -33,9 +33,7 @@ ROWS = [
  ("deepseek-v4-pro","DeepSeek","DeepSeek V4 Pro","flagship",1.32,3.96,0.03,0.0,"F","Peak-hour rate used (conservative); off-peak is half. No batch API."),
  ("deepseek-v4-flash","DeepSeek","DeepSeek V4 Flash","mid",0.44,1.32,0.03,0.0,"M","Peak-hour rate used. Prices changed several times in 2026: verify."),
  ("deepseek-v4-1-flash","DeepSeek","DeepSeek V4.1 Flash","small",0.30,1.20,0.02,0.0,"S","Peak-hour rate used."),
- ("groq-gpt-oss-120b","Groq (open-weight)","gpt-oss-120b on Groq","flagship",0.15,0.60,0.50,0.5,"F","Open-weight model hosted by Groq. Cached input at half price."),
- ("groq-llama-3-3-70b","Groq (open-weight)","Llama 3.3 70B on Groq","mid",0.59,0.79,1.0,0.5,"M","Some sources list Llama on Groq as enterprise-only now: verify."),
- ("groq-llama-3-1-8b","Groq (open-weight)","Llama 3.1 8B on Groq","small",0.05,0.08,1.0,0.5,"S","Some sources list this as enterprise-only now: verify."),
+ ("groq-gpt-oss-120b","Groq (open-weight)","gpt-oss-120b on Groq","flagship",0.33,0.71,0.515,0.5,"F","Open-weight model hosted by Groq."),
 ]
 
 TASKS = ["chat","classification","summarisation","code","rag","agentic"]

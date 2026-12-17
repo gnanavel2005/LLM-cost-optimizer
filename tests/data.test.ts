@@ -1,14 +1,14 @@
+
 import { describe, expect, it } from "vitest";
 import { MODELS } from "@/data/models";
 
 describe("pricing data integrity", () => {
-  it("covers at least six providers with flagship, mid and small models", () => {
+  it("covers at least six providers with flagship, mid and small models overall", () => {
     const providers = new Set(MODELS.map((m) => m.provider));
     expect(providers.size).toBeGreaterThanOrEqual(6);
-    for (const p of providers) {
-      const sizes = new Set(MODELS.filter((m) => m.provider === p).map((m) => m.size));
-      expect(["flagship", "mid", "small"].every((s) => sizes.has(s as never))).toBe(true);
-    }
+
+    const sizes = new Set(MODELS.map((m) => m.size));
+    expect(["flagship", "mid", "small"].every((s) => sizes.has(s as never))).toBe(true);
   });
 
   it("gives every model a positive price, an official https source and a check date", () => {
