@@ -20,7 +20,6 @@ const memLeads = (g.__leads ??= []);
 
 const headers = () => ({
   apikey: SB_KEY as string,
-  Authorization: `Bearer ${SB_KEY}`,
   "Content-Type": "application/json",
 });
 
