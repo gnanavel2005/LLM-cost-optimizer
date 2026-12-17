@@ -8,6 +8,10 @@ interface Lead {
 const SB_URL = process.env.SUPABASE_URL;
 const SB_KEY = process.env.SUPABASE_SERVICE_KEY;
 const useSupabase = Boolean(SB_URL && SB_KEY);
+console.log("SUPABASE CONFIG:", {
+  urlExists: !!SB_URL,
+  keyExists: !!SB_KEY,
+});
 
 // Dev fallback only. It disappears on restart and is not shared between serverless instances.
 const g = globalThis as unknown as { __reports?: Map<string, WorkloadLine[]>; __leads?: Lead[] };
