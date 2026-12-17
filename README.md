@@ -10,6 +10,17 @@ Token Ledger analyzes an LLM workload and generates a line-by-line cost report, 
 
 **Demo Video:** Coming soon.
 
+## Screenshots
+
+### Home Page
+![Home](docs/screenshot-home.png)
+
+### Cost Report
+![Report](docs/screenshot-report.png)
+
+### Shareable Report
+![Share](docs/screenshot-share.png)
+
 ## Features
 
 - LLM workload cost estimation.
