@@ -1,53 +1,129 @@
-# Token Ledger: LLM cost optimizer
+# Token Ledger – LLM Cost Optimizer
 
-A free web app that takes a plain-English or form description of an LLM workload and returns a line-by-line cost report: cheaper models that meet the quality bar, missed caching and batch savings, and total monthly and annual savings. Built for engineers and founders whose API bill keeps growing, and as a lead-generation tool for Meterline (a fictional company created for the assignment).
+A free web application that helps engineers and founders estimate and optimize their Large Language Model (LLM) API costs.
 
-**Live:** TODO add your deployed URL  
-**Demo video:** TODO add link  
-**Screenshots:** TODO add at least 3 (`docs/screenshot-home.png`, `docs/screenshot-report.png`, `docs/screenshot-share.png`)
+Token Ledger analyzes an LLM workload and generates a line-by-line cost report, suggesting cheaper models, caching, batch processing, and other optimization opportunities.
 
-## Quick start
+## Live Demo
+
+**Live Website:** https://llm-cost-optimizer-ndifh3kmh-gnanavel2005.vercel.app/
+
+**Demo Video:** Coming soon.
+
+## Features
+
+- LLM workload cost estimation.
+- Model cost comparison and optimization suggestions.
+- Monthly and annual savings estimates.
+- Report generation and sharing.
+- Persistent report storage using Supabase.
+- Email report delivery using Resend.
+- Responsive web interface.
+- No login required to use the application.
+
+## Tech Stack
+
+- **Frontend:** Next.js, React, TypeScript
+- **Backend:** Next.js API Routes
+- **Database:** Supabase
+- **Email Service:** Resend
+- **Deployment:** Vercel
+- **Testing:** Vitest
+
+## Quick Start
+
+Clone the repository:
+
+```bash
+git clone https://github.com/gnanavel2005/LLM-cost-optimizer.git
+cd LLM-cost-optimizer
+```
+
+Install dependencies:
 
 ```bash
 npm install
-cp .env.example .env.local      # fill in keys, see table below
-npm run dev                     # http://localhost:3000
-npm test && npm run lint && npm run typecheck
 ```
 
-The app works with **no keys at all**: AI intake falls back to the manual form, reports are kept in memory, and email is skipped. Add keys one at a time.
+Create your environment file:
 
-### Environment variables
+```bash
+cp .env.example .env.local
+```
 
-| Variable | Needed for | Notes |
-|---|---|---|
-| `ANTHROPIC_API_KEY` | AI intake | Server only. Without it the manual form is used. |
-| `INTAKE_MODEL` | AI intake | Default `claude-haiku-4-5`. |
-| `INTAKE_PRICE_IN` / `INTAKE_PRICE_OUT` | spend cap | USD per 1M tokens for the model above. Keep them a bit high. |
-| `LLM_DAILY_CAP_USD` | spend cap | Default `2`. Must stay under the $5/day rule. |
-| `SUPABASE_URL`, `SUPABASE_SERVICE_KEY` | saved reports and leads | Run `supabase/schema.sql` once. Without them reports live in memory and vanish on restart. |
-| `RESEND_API_KEY`, `RESEND_FROM` | report email | Without a key the lead is still stored; the UI shows the link instead. |
-| `NEXT_PUBLIC_APP_URL` | OG tags, emails | Your public URL. |
+Add the required environment variables and start the development server:
 
-### Deploy (Vercel)
-1. Push to GitHub, import the repo in Vercel.
-2. Add the environment variables above (never commit `.env.local`).
-3. Run `supabase/schema.sql` in your Supabase project.
-4. In the Anthropic console, set a **workspace spend limit** too. The in-app cap is per server instance, so the console limit is the real hard stop.
-5. Run Lighthouse on the deployed URL (mobile) and record the scores here: TODO.
+```bash
+npm run dev
+```
 
-### Before you submit: update the prices
-Prices are the riskiest part of this project. Every row is marked unverified.
-1. `npm run check:prices` lists unverified rows.
-2. Open each URL in `PRICING_SOURCES.md`, confirm or fix the numbers in `scripts/gen-data.py`, set `CHECKED` to today.
-3. `python3 scripts/gen-data.py` regenerates `src/data/models.ts`, `PRICING_SOURCES.md` and `MODEL_TIERS.md`. Then set `verified: true` on rows you confirmed.
+Open http://localhost:3000
 
-## Decisions (trade-offs)
-1. **Next.js + TypeScript on Vercel.** One repo for UI, API routes and OG images, and the same types in the engine and the forms. Cost: heavier than vanilla for a two-page app.
-2. **Engine is pure functions; the LLM only does intake.** Money maths must be testable and repeatable. Cost: intake is less flexible than letting an LLM "explain" savings.
-3. **Fixed lever order: downgrade, routing, caching, batch, commit.** Each lever is priced on the state the previous one left, so savings cannot double-count. Cost: order is a modelling choice; another order gives slightly different splits (the total is what matters).
-4. **Uniform quality tiers per size class.** Defensible, cheap to maintain, honest about its limits in the report footer. Cost: it ignores that a strong mid model can beat an older flagship on a specific task.
-5. **No Supabase SDK, plain REST + in-memory fallback.** Fewer dependencies and the app runs with zero setup. Cost: the fallback and in-memory rate limiter are single-instance only (see ARCHITECTURE.md for the 10k/day path).
+Run tests:
 
-## Project map
-`src/lib/engine` cost engine · `src/lib/intake` prompt, schema, model matching · `src/app/api` intake, report, lead, og routes · `src/data/models.ts` generated price table · other `*.md` files are the assignment deliverables.
+```bash
+npm test
+npm run lint
+npm run typecheck
+```
+
+## Environment Variables
+
+| Variable | Purpose |
+|---|---|
+| `ANTHROPIC_API_KEY` | AI workload intake |
+| `INTAKE_MODEL` | AI intake model |
+| `INTAKE_PRICE_IN` | Input token pricing |
+| `INTAKE_PRICE_OUT` | Output token pricing |
+| `LLM_DAILY_CAP_USD` | Daily spend cap |
+| `SUPABASE_URL` | Supabase project URL |
+| `SUPABASE_SERVICE_KEY` | Secure server-side database access |
+| `RESEND_API_KEY` | Email delivery |
+| `RESEND_FROM` | Sender email address |
+| `NEXT_PUBLIC_APP_URL` | Public application URL |
+
+Never commit API keys or `.env.local` to GitHub.
+
+## Database
+
+Supabase is used to store saved reports and lead information.
+
+The application uses Supabase REST API for database operations.
+
+## Deployment
+
+The application is deployed using Vercel.
+
+1. Push the project to GitHub.
+2. Import the repository into Vercel.
+3. Configure the required environment variables.
+4. Set up the Supabase database tables.
+5. Configure Resend for email delivery.
+6. Deploy the application.
+
+## Project Structure
+
+- `src/lib/engine` – Cost calculation engine.
+- `src/lib/intake` – Workload intake and validation.
+- `src/app/api` – API routes for intake, reports, leads and OG images.
+- `src/data/models.ts` – Model pricing data.
+- `supabase/` – Database schema.
+- `tests/` – Application tests.
+
+## Testing
+
+The project includes automated tests for pricing data and cost calculation logic.
+
+Latest confirmed test result: **22 tests passed.**
+
+## Future Improvements
+
+- Add more AI model providers.
+- Improve pricing verification and updates.
+- Add dashboard analytics.
+- Add downloadable PDF reports.
+- Add detailed cost comparison charts.
+
+---
+
+**Built as an LLM cost optimization project using Next.js, TypeScript, Supabase and Resend.**
