@@ -18,7 +18,11 @@ export async function POST(req: Request) {
   try {
     const id = await saveReport(parsed.data);
     return NextResponse.json({ ok: true, id });
-  } catch {
-    return NextResponse.json({ ok: false, message: "Could not save the report." }, { status: 500 });
+    } catch (error) {
+    console.error("REPORT_SAVE_ERROR:", error);
+    return NextResponse.json(
+      { ok: false, message: "Could not save the report." },
+      { status: 500 }
+    );
   }
 }
