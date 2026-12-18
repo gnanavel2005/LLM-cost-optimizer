@@ -27,8 +27,8 @@ A user who says **must stay frontier** is only offered tier 1, **good enough** t
 | Claude Haiku 4.5 | small | 3 | 2 | 3 | 3 | 3 | 3 |
 | GPT-5.4 | flagship | 1 | 1 | 1 | 1 | 1 | 1 |
 | GPT-5.4 mini | mid | 2 | 2 | 2 | 2 | 2 | 2 |
-| GPT-5 mini | mid | 2 | 2 | 2 | 2 | 2 | 2 |
-| GPT-5 nano | small | 3 | 2 | 3 | 3 | 3 | 3 |
+| GPT-5 mini (shutdown) | mid | 2 | 2 | 2 | 2 | 2 | 2 |
+| GPT-5 nano (shutdown) | small | 3 | 2 | 3 | 3 | 3 | 3 |
 | GPT-4.1 (legacy) | mid | 2 | 2 | 2 | 2 | 2 | 2 |
 | Gemini 3.1 Pro (preview) | flagship | 1 | 1 | 1 | 1 | 1 | 1 |
 | Gemini 3 Flash (preview) | mid | 2 | 2 | 2 | 2 | 2 | 2 |

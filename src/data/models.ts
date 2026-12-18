@@ -157,7 +157,7 @@ export const MODELS: Model[] = [
   {
     "id": "openai-gpt-5-mini",
     "provider": "OpenAI",
-    "name": "GPT-5 mini",
+    "name": "GPT-5 mini (shutdown)",
     "size": "mid",
     "inputPer1M": 0.25,
     "outputPer1M": 2.0,
@@ -174,12 +174,12 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://developers.openai.com/api/docs/pricing",
     "checkedOn": "2026-12-15",
     "verified": false,
-    "note": "Older, cheaper mid model."
+    "note": "Model shut down; retained for historical reference only."
   },
   {
     "id": "openai-gpt-5-nano",
     "provider": "OpenAI",
-    "name": "GPT-5 nano",
+    "name": "GPT-5 nano (shutdown)",
     "size": "small",
     "inputPer1M": 0.05,
     "outputPer1M": 0.4,
@@ -195,7 +195,8 @@ export const MODELS: Model[] = [
     },
     "pricingUrl": "https://developers.openai.com/api/docs/pricing",
     "checkedOn": "2026-12-15",
-    "verified": false
+    "verified": false,
+    "note": "Model shut down; retained for historical reference only."
   },
   {
     "id": "openai-gpt-4-1",

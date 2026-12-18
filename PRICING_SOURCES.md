@@ -20,14 +20,15 @@ Every price in `src/data/models.ts` is listed here with the official page it com
 ## OpenAI
 - GPT-5.4: input $2.500 / output $15.000 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-15 (unverified by a human)
 - GPT-5.4 mini: input $0.750 / output $4.500 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-15 (unverified by a human)
-- GPT-5 mini: input $0.250 / output $2.000 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-15 (unverified by a human)
-- GPT-5 nano: input $0.050 / output $0.400 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-15 (unverified by a human)
+- GPT-5 mini (shutdown): input $0.250 / output $2.000 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-15 (unverified by a human)
+- GPT-5 nano (shutdown): input $0.050 / output $0.400 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-15 (unverified by a human)
 - GPT-4.1 (legacy): input $2.000 / output $8.000 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-15 (unverified by a human)
-- Prompt caching (cache read as multiple of input price): GPT-5.4 0.1x, GPT-5.4 mini 0.1x, GPT-5 mini 0.1x, GPT-5 nano 0.1x, GPT-4.1 (legacy) 0.25x — https://developers.openai.com/api/docs/pricing — checked 2026-12-15
-- Batch API discount: GPT-5.4 50%, GPT-5.4 mini 50%, GPT-5 mini 50%, GPT-5 nano 50%, GPT-4.1 (legacy) 50% — https://developers.openai.com/api/docs/pricing — checked 2026-12-15
+- Prompt caching (cache read as multiple of input price): GPT-5.4 0.1x, GPT-5.4 mini 0.1x, GPT-5 mini (shutdown) 0.1x, GPT-5 nano (shutdown) 0.1x, GPT-4.1 (legacy) 0.25x — https://developers.openai.com/api/docs/pricing — checked 2026-12-15
+- Batch API discount: GPT-5.4 50%, GPT-5.4 mini 50%, GPT-5 mini (shutdown) 50%, GPT-5 nano (shutdown) 50%, GPT-4.1 (legacy) 50% — https://developers.openai.com/api/docs/pricing — checked 2026-12-15
 - Notes:
   - GPT-5.4: Check whether a newer OpenAI flagship replaced it.
-  - GPT-5 mini: Older, cheaper mid model.
+  - GPT-5 mini (shutdown): Model shut down; retained for historical reference only.
+  - GPT-5 nano (shutdown): Model shut down; retained for historical reference only.
   - GPT-4.1 (legacy): Included so teams still on GPT-4-class models can select it.
 
 ## Google
