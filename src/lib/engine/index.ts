@@ -63,7 +63,11 @@ const baseline = (m: Model): Plan => ({
 /** Models whose tier for this task meets the quality requirement. */
 export function eligibleModels(line: WorkloadLine, models: Model[]): Model[] {
   const need = requiredTier(line.quality);
-  return models.filter((m) => m.tiers[line.task] <= need);
+  return models.filter(
+  (m) =>
+    !m.note?.toLowerCase().includes("shut down") &&
+    m.tiers[line.task] <= need
+);
 }
 
 /** Cheapest eligible model with no levers applied (a fair like-for-like comparison). */
