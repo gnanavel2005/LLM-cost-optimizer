@@ -22,6 +22,7 @@ A user who says **must stay frontier** is only offered tier 1, **good enough** t
 |---|---|---|---|---|---|---|---|
 | Claude Opus 5.5 | flagship | 1 | 1 | 1 | 1 | 1 | 1 |
 | Claude Sonnet 5.5 | mid | 2 | 2 | 2 | 2 | 2 | 2 |
+| Claude Haiku 5.5 | small | 3 | 2 | 3 | 3 | 3 | 3 |
 | Claude Haiku 4.5 | small | 3 | 2 | 3 | 3 | 3 | 3 |
 | GPT-5.4 | flagship | 1 | 1 | 1 | 1 | 1 | 1 |
 | GPT-5.4 mini | mid | 2 | 2 | 2 | 2 | 2 | 2 |

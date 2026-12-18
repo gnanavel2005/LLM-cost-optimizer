@@ -23,7 +23,7 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
     "checkedOn": "2026-12-15",
     "verified": false,
-    "note": "Cache hit 0.05x per Anthropic pricing docs."
+    "note": "Cache read is $0.20 per 1M tokens."
   },
   {
     "id": "anthropic-sonnet-5-5",
@@ -45,15 +45,15 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
     "checkedOn": "2026-12-15",
     "verified": false,
-    "note": "Cache hit 0.05x per Anthropic pricing docs."
+    "note": "Cache read is $0.10 per 1M tokens."
   },
   {
-    "id": "anthropic-haiku-4-5",
+    "id": "anthropic-haiku-5-5",
     "provider": "Anthropic",
-    "name": "Claude Haiku 4.5",
+    "name": "Claude Haiku 5.5",
     "size": "small",
-    "inputPer1M": 1.0,
-    "outputPer1M": 5.0,
+    "inputPer1M": 0.1,
+    "outputPer1M": 0.5,
     "cacheReadMult": 0.1,
     "batchDiscount": 0.5,
     "tiers": {
@@ -67,7 +67,29 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
     "checkedOn": "2026-12-15",
     "verified": false,
-    "note": "Check whether Haiku 5.5 is now the smallest model and update price."
+    "note": "Base rates up to 100K input tokens; higher rates above 100K."
+  },
+  {
+    "id": "anthropic-haiku-4-5",
+    "provider": "Anthropic",
+    "name": "Claude Haiku 4.5",
+    "size": "small",
+    "inputPer1M": 0.5,
+    "outputPer1M": 2.5,
+    "cacheReadMult": 0.1,
+    "batchDiscount": 0.5,
+    "tiers": {
+      "chat": 3,
+      "classification": 2,
+      "summarisation": 3,
+      "code": 3,
+      "rag": 3,
+      "agentic": 3
+    },
+    "pricingUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "checkedOn": "2026-12-15",
+    "verified": false,
+    "note": "Legacy model retained for existing users."
   },
   {
     "id": "openai-gpt-5-4",

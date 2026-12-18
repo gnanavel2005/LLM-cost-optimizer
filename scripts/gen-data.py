@@ -16,9 +16,10 @@ URL = {
 
 # id, provider, name, size, in, out, cacheReadMult, batchDiscount, tierClass, note
 ROWS = [
- ("anthropic-opus-5-5","Anthropic","Claude Opus 5.5","flagship",4.00,20.00,0.05,0.5,"F","Cache hit 0.05x per Anthropic pricing docs."),
- ("anthropic-sonnet-5-5","Anthropic","Claude Sonnet 5.5","mid",2.00,10.00,0.05,0.5,"M","Cache hit 0.05x per Anthropic pricing docs."),
- ("anthropic-haiku-4-5","Anthropic","Claude Haiku 4.5","small",1.00,5.00,0.10,0.5,"S","Check whether Haiku 5.5 is now the smallest model and update price."),
+  ("anthropic-opus-5-5","Anthropic","Claude Opus 5.5","flagship",4.00,20.00,0.05,0.5,"F","Cache read is $0.20 per 1M tokens."),
+ ("anthropic-sonnet-5-5","Anthropic","Claude Sonnet 5.5","mid",2.00,10.00,0.05,0.5,"M","Cache read is $0.10 per 1M tokens."),
+ ("anthropic-haiku-5-5","Anthropic","Claude Haiku 5.5","small",0.10,0.50,0.10,0.5,"S","Base rates up to 100K input tokens; higher rates above 100K."),
+ ("anthropic-haiku-4-5","Anthropic","Claude Haiku 4.5","small",0.50,2.50,0.10,0.5,"S","Legacy model retained for existing users."),
  ("openai-gpt-5-4","OpenAI","GPT-5.4","flagship",2.50,15.00,0.10,0.5,"F","Check whether a newer OpenAI flagship replaced it."),
  ("openai-gpt-5-4-mini","OpenAI","GPT-5.4 mini","mid",0.75,4.50,0.10,0.5,"M",""),
  ("openai-gpt-5-mini","OpenAI","GPT-5 mini","mid",0.25,2.00,0.10,0.5,"M","Older, cheaper mid model."),

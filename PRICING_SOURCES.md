@@ -7,13 +7,15 @@ Every price in `src/data/models.ts` is listed here with the official page it com
 ## Anthropic
 - Claude Opus 5.5: input $4.000 / output $20.000 per 1M tokens — https://platform.claude.com/docs/en/about-claude/pricing — checked 2026-12-15 (unverified by a human)
 - Claude Sonnet 5.5: input $2.000 / output $10.000 per 1M tokens — https://platform.claude.com/docs/en/about-claude/pricing — checked 2026-12-15 (unverified by a human)
-- Claude Haiku 4.5: input $1.000 / output $5.000 per 1M tokens — https://platform.claude.com/docs/en/about-claude/pricing — checked 2026-12-15 (unverified by a human)
-- Prompt caching (cache read as multiple of input price): Claude Opus 5.5 0.05x, Claude Sonnet 5.5 0.05x, Claude Haiku 4.5 0.1x — https://platform.claude.com/docs/en/about-claude/pricing — checked 2026-12-15
-- Batch API discount: Claude Opus 5.5 50%, Claude Sonnet 5.5 50%, Claude Haiku 4.5 50% — https://platform.claude.com/docs/en/about-claude/pricing — checked 2026-12-15
+- Claude Haiku 5.5: input $0.100 / output $0.500 per 1M tokens — https://platform.claude.com/docs/en/about-claude/pricing — checked 2026-12-15 (unverified by a human)
+- Claude Haiku 4.5: input $0.500 / output $2.500 per 1M tokens — https://platform.claude.com/docs/en/about-claude/pricing — checked 2026-12-15 (unverified by a human)
+- Prompt caching (cache read as multiple of input price): Claude Opus 5.5 0.05x, Claude Sonnet 5.5 0.05x, Claude Haiku 5.5 0.1x, Claude Haiku 4.5 0.1x — https://platform.claude.com/docs/en/about-claude/pricing — checked 2026-12-15
+- Batch API discount: Claude Opus 5.5 50%, Claude Sonnet 5.5 50%, Claude Haiku 5.5 50%, Claude Haiku 4.5 50% — https://platform.claude.com/docs/en/about-claude/pricing — checked 2026-12-15
 - Notes:
-  - Claude Opus 5.5: Cache hit 0.05x per Anthropic pricing docs.
-  - Claude Sonnet 5.5: Cache hit 0.05x per Anthropic pricing docs.
-  - Claude Haiku 4.5: Check whether Haiku 5.5 is now the smallest model and update price.
+  - Claude Opus 5.5: Cache read is $0.20 per 1M tokens.
+  - Claude Sonnet 5.5: Cache read is $0.10 per 1M tokens.
+  - Claude Haiku 5.5: Base rates up to 100K input tokens; higher rates above 100K.
+  - Claude Haiku 4.5: Legacy model retained for existing users.
 
 ## OpenAI
 - GPT-5.4: input $2.500 / output $15.000 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-15 (unverified by a human)
