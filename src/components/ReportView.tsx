@@ -88,6 +88,11 @@ export function ReportView({ analysis, lines }: { analysis: WorkloadAnalysis; li
               <p className="mt-2 text-sm text-mute">{r.reason}</p>
 
               <h4 className="mt-5 text-sm font-medium">Top model options for this line</h4>
+<p className="mt-1 text-xs text-mute">
+  Standalone model estimates include caching and batch pricing,
+  but exclude routing and the 20% committed-capacity discount.
+  Final recommended cost above includes applicable optimisations.
+</p>
               <div className="mt-2 overflow-x-auto">
                 <table className="w-full min-w-[32rem] text-left text-sm">
                   <caption className="sr-only">Top three model options with caching and batch applied</caption>
