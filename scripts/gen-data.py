@@ -22,7 +22,7 @@ ROWS = [
  ("anthropic-haiku-5-5","Anthropic","Claude Haiku 5.5","small",0.10,0.50,0.10,0.5,"S","Base rates up to 100K input tokens; higher rates above 100K."),
  ("anthropic-haiku-4-5","Anthropic","Claude Haiku 4.5","small",1.00,5.00,0.10,0.5,"S",""),
  ("openai-gpt-5-4","OpenAI","GPT-5.4","flagship",2.50,15.00,0.10,0.5,"F","Check whether a newer OpenAI flagship replaced it."),
- ("openai-gpt-5-4-mini","OpenAI","GPT-5.4 mini","mid",0.75,4.50,0.10,0.5,"M",""),
+("openai-gpt-5-4-mini","OpenAI","GPT-5.4 mini","mid",0.75,4.50,0.10,0.5,"M",""),
  ("openai-gpt-5-mini","OpenAI","GPT-5 mini","mid",0.25,2.00,0.10,0.5,"M","Older, cheaper mid model."),
  ("openai-gpt-5-nano","OpenAI","GPT-5 nano","small",0.05,0.40,0.10,0.5,"S",""),
  ("openai-gpt-4-1","OpenAI","GPT-4.1 (legacy)","mid",2.00,8.00,0.25,0.5,"M","Included so teams still on GPT-4-class models can select it."),
