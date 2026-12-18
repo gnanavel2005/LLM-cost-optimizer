@@ -4,6 +4,27 @@ import type { Model } from "@/lib/types";
 // Every row starts verified:false. Flip it only after you re-read the official page yourself.
 export const MODELS: Model[] = [
   {
+    "id": "anthropic-fable-5-2",
+    "provider": "Anthropic",
+    "name": "Claude Fable 5.2",
+    "size": "flagship",
+    "inputPer1M": 8.0,
+    "outputPer1M": 40.0,
+    "cacheReadMult": 0.025,
+    "batchDiscount": 0.5,
+    "tiers": {
+      "chat": 1,
+      "classification": 1,
+      "summarisation": 1,
+      "code": 1,
+      "rag": 1,
+      "agentic": 1
+    },
+    "pricingUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "checkedOn": "2026-12-15",
+    "verified": false
+  },
+  {
     "id": "anthropic-opus-5-5",
     "provider": "Anthropic",
     "name": "Claude Opus 5.5",
@@ -74,8 +95,8 @@ export const MODELS: Model[] = [
     "provider": "Anthropic",
     "name": "Claude Haiku 4.5",
     "size": "small",
-    "inputPer1M": 0.5,
-    "outputPer1M": 2.5,
+    "inputPer1M": 1.0,
+    "outputPer1M": 5.0,
     "cacheReadMult": 0.1,
     "batchDiscount": 0.5,
     "tiers": {
@@ -88,8 +109,7 @@ export const MODELS: Model[] = [
     },
     "pricingUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
     "checkedOn": "2026-12-15",
-    "verified": false,
-    "note": "Legacy model retained for existing users."
+    "verified": false
   },
   {
     "id": "openai-gpt-5-4",

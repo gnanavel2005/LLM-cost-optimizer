@@ -20,6 +20,7 @@ A user who says **must stay frontier** is only offered tier 1, **good enough** t
 
 | Model | Size class | chat | classification | summarisation | code | rag | agentic |
 |---|---|---|---|---|---|---|---|
+| Claude Fable 5.2 | flagship | 1 | 1 | 1 | 1 | 1 | 1 |
 | Claude Opus 5.5 | flagship | 1 | 1 | 1 | 1 | 1 | 1 |
 | Claude Sonnet 5.5 | mid | 2 | 2 | 2 | 2 | 2 | 2 |
 | Claude Haiku 5.5 | small | 3 | 2 | 3 | 3 | 3 | 3 |
