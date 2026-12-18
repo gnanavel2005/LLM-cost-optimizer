@@ -105,7 +105,11 @@ export function analyseLine(line: WorkloadLine, models: Model[]): LineResult {
   // 2. Routing: never for "must stay frontier"; sends an assumed share of easy traffic to the cheapest model.
   if (line.quality !== "frontier") {
     const cheapest = models
-      .filter((m) => m.tiers[line.task] <= 3)
+    .filter(
+  (m) =>
+    !m.note?.toLowerCase().includes("shut down") &&
+    m.tiers[line.task] <= 3
+)
       .map((m) => ({ m, c: monthlyCost(line, baseline(m)) }))
       .sort((a, b) => a.c - b.c)[0]?.m;
     if (cheapest && cheapest.id !== plan.primary.id) {
