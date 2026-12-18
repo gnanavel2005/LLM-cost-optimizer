@@ -3,7 +3,7 @@ Run: python3 scripts/gen-data.py   (edit ROWS when you re-verify prices)"""
 import json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-CHECKED = "2026-12-15"
+CHECKED = "2026-12-18"
 
 URL = {
   "Anthropic": "https://platform.claude.com/docs/en/about-claude/pricing",
@@ -19,7 +19,7 @@ ROWS = [
     ("anthropic-fable-5-2","Anthropic","Claude Fable 5.2","flagship",8.00,40.00,0.025,0.5,"F",""),
   ("anthropic-opus-5-5","Anthropic","Claude Opus 5.5","flagship",4.00,20.00,0.05,0.5,"F","Cache read is $0.20 per 1M tokens."),
  ("anthropic-sonnet-5-5","Anthropic","Claude Sonnet 5.5","mid",2.00,10.00,0.05,0.5,"M","Cache read is $0.10 per 1M tokens."),
- ("anthropic-haiku-5-5","Anthropic","Claude Haiku 5.5","small",0.10,0.50,0.10,0.5,"S","Base rates up to 100K input tokens; higher rates above 100K."),
+ ("anthropic-haiku-5-5","Anthropic","Claude Haiku 5.5","small",0.10,0.50,0.10,0.5,"S","Cache read is $0.01/MTok up to 100K input tokens; higher rates above 100K."),
  ("anthropic-haiku-4-5","Anthropic","Claude Haiku 4.5","small",1.00,5.00,0.10,0.5,"S",""),
  ("openai-gpt-5-4","OpenAI","GPT-5.4","flagship",2.50,15.00,0.10,0.5,"F","Check whether a newer OpenAI flagship replaced it."),
 ("openai-gpt-5-4-mini","OpenAI","GPT-5.4 mini","mid",0.75,4.50,0.10,0.5,"M",""),

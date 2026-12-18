@@ -21,7 +21,7 @@ export const MODELS: Model[] = [
       "agentic": 1
     },
     "pricingUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false
   },
   {
@@ -42,7 +42,7 @@ export const MODELS: Model[] = [
       "agentic": 1
     },
     "pricingUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Cache read is $0.20 per 1M tokens."
   },
@@ -64,7 +64,7 @@ export const MODELS: Model[] = [
       "agentic": 2
     },
     "pricingUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Cache read is $0.10 per 1M tokens."
   },
@@ -86,9 +86,9 @@ export const MODELS: Model[] = [
       "agentic": 3
     },
     "pricingUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
-    "note": "Base rates up to 100K input tokens; higher rates above 100K."
+    "note": "Cache read is $0.01/MTok up to 100K input tokens; higher rates above 100K."
   },
   {
     "id": "anthropic-haiku-4-5",
@@ -108,7 +108,7 @@ export const MODELS: Model[] = [
       "agentic": 3
     },
     "pricingUrl": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false
   },
   {
@@ -129,7 +129,7 @@ export const MODELS: Model[] = [
       "agentic": 1
     },
     "pricingUrl": "https://developers.openai.com/api/docs/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Check whether a newer OpenAI flagship replaced it."
   },
@@ -151,7 +151,7 @@ export const MODELS: Model[] = [
       "agentic": 2
     },
     "pricingUrl": "https://developers.openai.com/api/docs/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false
   },
   {
@@ -172,7 +172,7 @@ export const MODELS: Model[] = [
       "agentic": 2
     },
     "pricingUrl": "https://developers.openai.com/api/docs/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Model shut down; retained for historical reference only."
   },
@@ -194,7 +194,7 @@ export const MODELS: Model[] = [
       "agentic": 3
     },
     "pricingUrl": "https://developers.openai.com/api/docs/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Model shut down; retained for historical reference only."
   },
@@ -216,7 +216,7 @@ export const MODELS: Model[] = [
       "agentic": 2
     },
     "pricingUrl": "https://developers.openai.com/api/docs/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Included so teams still on GPT-4-class models can select it."
   },
@@ -238,7 +238,7 @@ export const MODELS: Model[] = [
       "agentic": 1
     },
     "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Prices double above 200K-token prompts; engine ignores that cliff."
   },
@@ -260,7 +260,7 @@ export const MODELS: Model[] = [
       "agentic": 2
     },
     "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Cache multiplier assumed 0.1x: verify."
   },
@@ -282,7 +282,7 @@ export const MODELS: Model[] = [
       "agentic": 3
     },
     "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false
   },
   {
@@ -303,7 +303,7 @@ export const MODELS: Model[] = [
       "agentic": 1
     },
     "pricingUrl": "https://docs.mistral.ai/models/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Regular rate; launch promos ignored."
   },
@@ -325,7 +325,7 @@ export const MODELS: Model[] = [
       "agentic": 2
     },
     "pricingUrl": "https://docs.mistral.ai/models/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Costs more than Large 4: the engine will simply not pick it."
   },
@@ -347,7 +347,7 @@ export const MODELS: Model[] = [
       "agentic": 3
     },
     "pricingUrl": "https://docs.mistral.ai/models/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false
   },
   {
@@ -368,7 +368,7 @@ export const MODELS: Model[] = [
       "agentic": 1
     },
     "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Peak-hour rate used (conservative); off-peak is half. No batch API."
   },
@@ -390,7 +390,7 @@ export const MODELS: Model[] = [
       "agentic": 2
     },
     "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Peak-hour rate used. Prices changed several times in 2026: verify."
   },
@@ -412,7 +412,7 @@ export const MODELS: Model[] = [
       "agentic": 3
     },
     "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Peak-hour rate used."
   },
@@ -434,7 +434,7 @@ export const MODELS: Model[] = [
       "agentic": 1
     },
     "pricingUrl": "https://groq.com/pricing",
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-18",
     "verified": false,
     "note": "Open-weight model hosted by Groq."
   }
