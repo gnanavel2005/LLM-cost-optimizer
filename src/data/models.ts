@@ -309,28 +309,6 @@ export const MODELS: Model[] = [
     "note": "Regular rate; launch promos ignored."
   },
   {
-    "id": "mistral-medium-3-5",
-    "provider": "Mistral",
-    "name": "Mistral Medium 3.5",
-    "size": "mid",
-    "inputPer1M": 1.5,
-    "outputPer1M": 7.5,
-    "cacheReadMult": 0.1,
-    "batchDiscount": 0.5,
-    "tiers": {
-      "chat": 2,
-      "classification": 2,
-      "summarisation": 2,
-      "code": 2,
-      "rag": 2,
-      "agentic": 2
-    },
-    "pricingUrl": "https://docs.mistral.ai/models/pricing",
-    "checkedOn": "2026-12-18",
-    "verified": false,
-    "note": "Costs more than Large 4: the engine will simply not pick it."
-  },
-  {
     "id": "mistral-small-4",
     "provider": "Mistral",
     "name": "Mistral Small 4",

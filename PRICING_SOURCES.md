@@ -44,13 +44,11 @@ Every price in `src/data/models.ts` is listed here with the official page it com
 
 ## Mistral
 - Mistral Large 4: input $0.700 / output $2.100 per 1M tokens — https://docs.mistral.ai/models/pricing — checked 2026-12-18 (unverified by a human)
-- Mistral Medium 3.5: input $1.500 / output $7.500 per 1M tokens — https://docs.mistral.ai/models/pricing — checked 2026-12-18 (unverified by a human)
 - Mistral Small 4: input $0.150 / output $0.600 per 1M tokens — https://docs.mistral.ai/models/pricing — checked 2026-12-18 (unverified by a human)
-- Prompt caching (cache read as multiple of input price): Mistral Large 4 0.1x, Mistral Medium 3.5 0.1x, Mistral Small 4 0.1x — https://docs.mistral.ai/models/pricing — checked 2026-12-18
-- Batch API discount: Mistral Large 4 50%, Mistral Medium 3.5 50%, Mistral Small 4 50% — https://docs.mistral.ai/models/pricing — checked 2026-12-18
+- Prompt caching (cache read as multiple of input price): Mistral Large 4 0.1x, Mistral Small 4 0.1x — https://docs.mistral.ai/models/pricing — checked 2026-12-18
+- Batch API discount: Mistral Large 4 50%, Mistral Small 4 50% — https://docs.mistral.ai/models/pricing — checked 2026-12-18
 - Notes:
   - Mistral Large 4: Regular rate; launch promos ignored.
-  - Mistral Medium 3.5: Costs more than Large 4: the engine will simply not pick it.
 
 ## DeepSeek
 - DeepSeek V4 Pro: input $1.320 / output $3.960 per 1M tokens — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18 (unverified by a human)

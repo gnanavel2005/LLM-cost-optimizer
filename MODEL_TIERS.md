@@ -34,7 +34,6 @@ A user who says **must stay frontier** is only offered tier 1, **good enough** t
 | Gemini 3 Flash (preview) | mid | 2 | 2 | 2 | 2 | 2 | 2 |
 | Gemini 3.1 Flash-Lite | small | 3 | 2 | 3 | 3 | 3 | 3 |
 | Mistral Large 4 | flagship | 1 | 1 | 1 | 1 | 1 | 1 |
-| Mistral Medium 3.5 | mid | 2 | 2 | 2 | 2 | 2 | 2 |
 | Mistral Small 4 | small | 3 | 2 | 3 | 3 | 3 | 3 |
 | DeepSeek V4 Pro | flagship | 1 | 1 | 1 | 1 | 1 | 1 |
 | DeepSeek V4.1 Flash | mid | 2 | 2 | 2 | 2 | 2 | 2 |

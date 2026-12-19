@@ -30,7 +30,6 @@ ROWS = [
  ("google-gemini-3-flash","Google","Gemini 3 Flash (preview)","mid",0.50,3.00,0.10,0.5,"M","Official pricing: input $0.50, output $3.00, cached input $0.05."),
  ("google-gemini-3-1-flash-lite","Google","Gemini 3.1 Flash-Lite","small",0.25,1.50,0.10,0.5,"S","Official pricing: input $0.25, output $1.50, cached input $0.025 (text/image/video); audio input $0.50, cached $0.05."),
  ("mistral-large-4","Mistral","Mistral Large 4","flagship",0.70,2.10,0.10,0.5,"F","Regular rate; launch promos ignored."),
- ("mistral-medium-3-5","Mistral","Mistral Medium 3.5","mid",1.50,7.50,0.10,0.5,"M","Costs more than Large 4: the engine will simply not pick it."),
  ("mistral-small-4","Mistral","Mistral Small 4","small",0.15,0.60,0.10,0.5,"S",""),
  ("deepseek-v4-pro","DeepSeek","DeepSeek V4 Pro","flagship",1.32,3.96,0.044,0.0,"F","Official peak pricing; cache miss input $1.32, cache hit $0.044, output $3.96."),
 ("deepseek-flash","DeepSeek","DeepSeek V4.1 Flash","mid",0.30,1.20,0.006,0.0,"M","Official peak pricing; cache miss input $0.30, cache hit $0.006, output $1.20."),
