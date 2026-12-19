@@ -4,7 +4,9 @@ A free web application that helps developers, engineers, and founders understand
 
 Token Ledger analyzes LLM workloads and generates detailed cost reports with recommendations for cheaper models, prompt caching, batch processing, model routing, and other cost optimization opportunities.
 
-## Live Demo
+## Demo Video
+
+[Watch Token Ledger – LLM Cost Optimizer Demo](https://drive.google.com/file/d/1Yci0eHFmj20WqsEiEXjZk3zi7k0EGKt2/view?usp=sharing)
 
 **Live Website:** https://llm-cost-optimizer-orcin.vercel.app/
 
