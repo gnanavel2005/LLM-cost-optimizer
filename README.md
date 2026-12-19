@@ -8,6 +8,8 @@ Token Ledger analyzes an LLM workload and generates a line-by-line cost report, 
 
 **Live Website:** https://llm-cost-optimizer-ndifh3kmh-gnanavel2005.vercel.app/
 
+**Sample Cost Report:** https://llm-cost-optimizer-ndifh3kmh-gnanavel2005.vercel.app/r/l07om7v2
+
 **Demo Video:** Coming soon.
 
 ## Screenshots
