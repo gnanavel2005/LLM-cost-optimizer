@@ -32,9 +32,8 @@ ROWS = [
  ("mistral-large-4","Mistral","Mistral Large 4","flagship",0.70,2.10,0.10,0.5,"F","Regular rate; launch promos ignored."),
  ("mistral-medium-3-5","Mistral","Mistral Medium 3.5","mid",1.50,7.50,0.10,0.5,"M","Costs more than Large 4: the engine will simply not pick it."),
  ("mistral-small-4","Mistral","Mistral Small 4","small",0.15,0.60,0.10,0.5,"S",""),
- ("deepseek-v4-pro","DeepSeek","DeepSeek V4 Pro","flagship",1.32,3.96,0.03,0.0,"F","Peak-hour rate used (conservative); off-peak is half. No batch API."),
- ("deepseek-v4-flash","DeepSeek","DeepSeek V4 Flash","mid",0.44,1.32,0.03,0.0,"M","Peak-hour rate used. Prices changed several times in 2026: verify."),
- ("deepseek-v4-1-flash","DeepSeek","DeepSeek V4.1 Flash","small",0.30,1.20,0.02,0.0,"S","Peak-hour rate used."),
+ ("deepseek-v4-pro","DeepSeek","DeepSeek V4 Pro","flagship",1.32,3.96,0.044,0.0,"F","Official peak pricing; cache miss input $1.32, cache hit $0.044, output $3.96."),
+("deepseek-flash","DeepSeek","DeepSeek V4.1 Flash","mid",0.30,1.20,0.006,0.0,"M","Official peak pricing; cache miss input $0.30, cache hit $0.006, output $1.20."),
  ("groq-gpt-oss-120b","Groq (open-weight)","gpt-oss-120b on Groq","flagship",0.33,0.71,0.515,0.5,"F","Open-weight model hosted by Groq."),
 ]
 

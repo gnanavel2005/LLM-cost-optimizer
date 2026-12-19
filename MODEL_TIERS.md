@@ -37,8 +37,7 @@ A user who says **must stay frontier** is only offered tier 1, **good enough** t
 | Mistral Medium 3.5 | mid | 2 | 2 | 2 | 2 | 2 | 2 |
 | Mistral Small 4 | small | 3 | 2 | 3 | 3 | 3 | 3 |
 | DeepSeek V4 Pro | flagship | 1 | 1 | 1 | 1 | 1 | 1 |
-| DeepSeek V4 Flash | mid | 2 | 2 | 2 | 2 | 2 | 2 |
-| DeepSeek V4.1 Flash | small | 3 | 2 | 3 | 3 | 3 | 3 |
+| DeepSeek V4.1 Flash | mid | 2 | 2 | 2 | 2 | 2 | 2 |
 | gpt-oss-120b on Groq | flagship | 1 | 1 | 1 | 1 | 1 | 1 |
 
 ## Where I had to use judgment

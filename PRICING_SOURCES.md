@@ -53,14 +53,12 @@ Every price in `src/data/models.ts` is listed here with the official page it com
 
 ## DeepSeek
 - DeepSeek V4 Pro: input $1.320 / output $3.960 per 1M tokens — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18 (unverified by a human)
-- DeepSeek V4 Flash: input $0.440 / output $1.320 per 1M tokens — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18 (unverified by a human)
 - DeepSeek V4.1 Flash: input $0.300 / output $1.200 per 1M tokens — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18 (unverified by a human)
-- Prompt caching (cache read as multiple of input price): DeepSeek V4 Pro 0.03x, DeepSeek V4 Flash 0.03x, DeepSeek V4.1 Flash 0.02x — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18
-- Batch API discount: DeepSeek V4 Pro 0%, DeepSeek V4 Flash 0%, DeepSeek V4.1 Flash 0% — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18
+- Prompt caching (cache read as multiple of input price): DeepSeek V4 Pro 0.044x, DeepSeek V4.1 Flash 0.006x — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18
+- Batch API discount: DeepSeek V4 Pro 0%, DeepSeek V4.1 Flash 0% — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18
 - Notes:
-  - DeepSeek V4 Pro: Peak-hour rate used (conservative); off-peak is half. No batch API.
-  - DeepSeek V4 Flash: Peak-hour rate used. Prices changed several times in 2026: verify.
-  - DeepSeek V4.1 Flash: Peak-hour rate used.
+  - DeepSeek V4 Pro: Official peak pricing; cache miss input $1.32, cache hit $0.044, output $3.96.
+  - DeepSeek V4.1 Flash: Official peak pricing; cache miss input $0.30, cache hit $0.006, output $1.20.
 
 ## Groq (open-weight)
 - gpt-oss-120b on Groq: input $0.330 / output $0.710 per 1M tokens — https://groq.com/pricing — checked 2026-12-18 (unverified by a human)

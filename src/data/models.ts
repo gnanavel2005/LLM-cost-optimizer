@@ -357,7 +357,7 @@ export const MODELS: Model[] = [
     "size": "flagship",
     "inputPer1M": 1.32,
     "outputPer1M": 3.96,
-    "cacheReadMult": 0.03,
+    "cacheReadMult": 0.044,
     "batchDiscount": 0.0,
     "tiers": {
       "chat": 1,
@@ -370,16 +370,16 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
     "checkedOn": "2026-12-18",
     "verified": false,
-    "note": "Peak-hour rate used (conservative); off-peak is half. No batch API."
+    "note": "Official peak pricing; cache miss input $1.32, cache hit $0.044, output $3.96."
   },
   {
-    "id": "deepseek-v4-flash",
+    "id": "deepseek-flash",
     "provider": "DeepSeek",
-    "name": "DeepSeek V4 Flash",
+    "name": "DeepSeek V4.1 Flash",
     "size": "mid",
-    "inputPer1M": 0.44,
-    "outputPer1M": 1.32,
-    "cacheReadMult": 0.03,
+    "inputPer1M": 0.3,
+    "outputPer1M": 1.2,
+    "cacheReadMult": 0.006,
     "batchDiscount": 0.0,
     "tiers": {
       "chat": 2,
@@ -392,29 +392,7 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
     "checkedOn": "2026-12-18",
     "verified": false,
-    "note": "Peak-hour rate used. Prices changed several times in 2026: verify."
-  },
-  {
-    "id": "deepseek-v4-1-flash",
-    "provider": "DeepSeek",
-    "name": "DeepSeek V4.1 Flash",
-    "size": "small",
-    "inputPer1M": 0.3,
-    "outputPer1M": 1.2,
-    "cacheReadMult": 0.02,
-    "batchDiscount": 0.0,
-    "tiers": {
-      "chat": 3,
-      "classification": 2,
-      "summarisation": 3,
-      "code": 3,
-      "rag": 3,
-      "agentic": 3
-    },
-    "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-    "checkedOn": "2026-12-18",
-    "verified": false,
-    "note": "Peak-hour rate used."
+    "note": "Official peak pricing; cache miss input $0.30, cache hit $0.006, output $1.20."
   },
   {
     "id": "groq-gpt-oss-120b",
