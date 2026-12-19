@@ -23,11 +23,12 @@ Token Ledger analyzes an LLM workload and generates a line-by-line cost report, 
 ## Features
 
 - LLM workload cost estimation.
+- Manual workload entry (AI-assisted intake currently disabled on the live deployment).
 - Model cost comparison and optimization suggestions.
 - Monthly and annual savings estimates.
 - Report generation and sharing.
 - Persistent report storage using Supabase.
-- Email report delivery using Resend.
+- Optional email report delivery using Resend (requires deployment configuration).
 - Responsive web interface.
 - No login required to use the application.
 
