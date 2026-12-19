@@ -14,17 +14,16 @@ Token Ledger analyzes LLM workloads and generates detailed cost reports with rec
 
 ## Screenshots
 
-### Home Page
+## Screenshots
 
-![Token Ledger Home Page](docs/screenshot-home.png.png)
+### Home Page
+![Token Ledger Home Page](docs/screenshot-home.png)
 
 ### Cost Report
-
-![Token Ledger Cost Report](docs/screenshot-report.png.png)
+![Token Ledger Cost Report](docs/screenshot-report.png)
 
 ### Shareable Report
-
-![Token Ledger Shareable Report](docs/screenshot-share.png.png)
+![Token Ledger Shareable Report](docs/screenshot-share.png)
 
 ## Features
 
