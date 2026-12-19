@@ -262,7 +262,7 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
     "checkedOn": "2026-12-18",
     "verified": false,
-    "note": "Cache multiplier assumed 0.1x: verify."
+    "note": "Official pricing: input $0.50, output $3.00, cached input $0.05."
   },
   {
     "id": "google-gemini-3-1-flash-lite",
@@ -271,7 +271,7 @@ export const MODELS: Model[] = [
     "size": "small",
     "inputPer1M": 0.25,
     "outputPer1M": 1.5,
-    "cacheReadMult": 0.2,
+    "cacheReadMult": 0.1,
     "batchDiscount": 0.5,
     "tiers": {
       "chat": 3,
@@ -283,7 +283,8 @@ export const MODELS: Model[] = [
     },
     "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
     "checkedOn": "2026-12-18",
-    "verified": false
+    "verified": false,
+    "note": "Official pricing: input $0.25, output $1.50, cached input $0.025 (text/image/video); audio input $0.50, cached $0.05."
   },
   {
     "id": "mistral-large-4",
