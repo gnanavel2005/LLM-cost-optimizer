@@ -31,18 +31,35 @@
 **Tomorrow:** Review pricing sources, test cost calculations, and audit project documentation.
 
 ## Day 4 — 2026-12-18
-**Hours worked:** To be filled after work.
-**Shipped today:** 
-**Learned:**
-**Stuck on:**
-**Tomorrow:**
+**Hours worked:** Approximately 6 hours.
+**Shipped today:**
+- Updated model pricing data.
+- Fixed shutdown model eligibility.
+- Regenerated model data and documentation.
+- Updated README and sample report link.
+- Pushed changes to GitHub and verified deployment.
+
+**Learned:** Model eligibility, pricing data, and optimization recommendations.
+
+**Stuck on:** Verifying provider pricing and model availability.
+
+**Tomorrow:** Test AI intake, report generation, and email delivery.
 
 ## Day 5 — 2026-12-19
-**Hours worked:** To be filled after work.
+**Hours worked:** Approximately 6 hours.
 **Shipped today:**
-**Learned:**
-**Stuck on:**
-**Tomorrow:**
+- Verified Groq-powered AI intake.
+- Tested cost calculation and optimization recommendations.
+- Tested shareable report and public access.
+- Verified report email delivery through Resend.
+- Verified GitHub CI checks passed.
+- Completed Lighthouse audit: Performance 100, Accessibility 100, Best Practices 96, SEO 100.
+
+**Learned:** Testing deployed APIs, email delivery, reports, and Lighthouse.
+
+**Stuck on:** Some model prices remain unverified; browser console errors need investigation.
+
+**Tomorrow:** Verify pricing, investigate console errors, and complete final checks.
 
 ## Day 6 — 2026-12-20
 **Hours worked:** To be filled after work.
