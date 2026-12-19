@@ -1,8 +1,8 @@
 # Token Ledger – LLM Cost Optimizer
 
-A free web application that helps engineers and founders estimate and optimize their Large Language Model (LLM) API costs.
+A free web application that helps developers, engineers, and founders understand and reduce their Large Language Model (LLM) API costs.
 
-Token Ledger analyzes an LLM workload and generates a line-by-line cost report, suggesting cheaper models, caching, batch processing, and other optimization opportunities.
+Token Ledger analyzes LLM workloads and generates detailed cost reports with recommendations for cheaper models, prompt caching, batch processing, model routing, and other cost optimization opportunities.
 
 ## Live Demo
 
@@ -10,102 +10,119 @@ Token Ledger analyzes an LLM workload and generates a line-by-line cost report, 
 
 **Sample Cost Report:** https://llm-cost-optimizer-ndifh3kmh-gnanavel2005.vercel.app/r/l07om7v2
 
-**Demo Video:** Coming soon.
+**GitHub Repository:** https://github.com/gnanavel2005/LLM-cost-optimizer
 
 ## Screenshots
 
 ### Home Page
-![Home](docs/screenshot-home.png.png)
+
+![Token Ledger Home Page](docs/screenshot-home.png.png)
 
 ### Cost Report
-![Report](docs/screenshot-report.png.png)
+
+![Token Ledger Cost Report](docs/screenshot-report.png.png)
 
 ### Shareable Report
-![Share](docs/screenshot-share.png...png)
+
+![Token Ledger Shareable Report](docs/screenshot-share.png.png)
+
 ## Features
 
 - LLM workload cost estimation.
-- Manual workload entry and AI-assisted workload intake.
-- Model cost comparison and optimization suggestions.
-- Monthly and annual savings estimates.
-- Report generation and sharing.
-- Persistent report storage using Supabase.
-- Optional email report delivery using Resend (requires deployment configuration).
+- Manual workload entry.
+- AI-assisted workload intake.
+- Model cost comparison.
+- Cheaper model recommendations based on quality requirements.
+- Prompt caching savings estimation.
+- Batch processing savings estimation.
+- Model routing recommendations.
+- Committed-capacity savings estimation.
+- Monthly and annual savings reports.
+- Line-by-line cost breakdown.
+- Save reports using Supabase.
+- Email report delivery using Resend.
+- Shareable reports with email and company details hidden.
 - Responsive web interface.
-- No login required to use the application.
+- No login required to calculate costs.
 
 ## Tech Stack
 
-- **Frontend:** Next.js, React, TypeScript
-- **Backend:** Next.js API Routes
-- **Database:** Supabase
-- **Email Service:** Resend
-- **Deployment:** Vercel
-- **Testing:** Vitest
+| Category | Technology |
+|---|---|
+| Frontend | Next.js, React, TypeScript |
+| Backend | Next.js API Routes |
+| Database | Supabase |
+| Email Service | Resend |
+| AI Integration | Groq |
+| Deployment | Vercel |
+| Testing | Vitest |
 
 ## Quick Start
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/gnanavel2005/LLM-cost-optimizer.git
 cd LLM-cost-optimizer
 ```
 
-Install dependencies:
+### 2. Install dependencies
 
 ```bash
 npm install
 ```
 
-Create your environment file:
+### 3. Configure environment variables
+
+Create a local environment file:
 
 ```bash
 cp .env.example .env.local
 ```
 
-Add the required environment variables and start the development server:
+Add the required API keys and configuration values using `.env.example` as the reference.
+
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-Open http://localhost:3000
+Open http://localhost:3000 in your browser.
 
-Run tests:
+## Testing
+
+Run automated tests:
 
 ```bash
 npm test
-npm run lint
+```
+
+Run TypeScript checks:
+
+```bash
 npm run typecheck
 ```
 
-## Environment Variables
+Run lint checks:
 
-| Variable | Purpose |
-|---|---|
-| `ANTHROPIC_API_KEY` | AI workload intake |
-| `INTAKE_MODEL` | AI intake model |
-| `INTAKE_PRICE_IN` | Input token pricing |
-| `INTAKE_PRICE_OUT` | Output token pricing |
-| `LLM_DAILY_CAP_USD` | Daily spend cap |
-| `SUPABASE_URL` | Supabase project URL |
-| `SUPABASE_SERVICE_KEY` | Secure server-side database access |
-| `RESEND_API_KEY` | Email delivery |
-| `RESEND_FROM` | Sender email address |
-| `NEXT_PUBLIC_APP_URL` | Public application URL |
+```bash
+npm run lint
+```
 
-Never commit API keys or `.env.local` to GitHub.
+**Latest confirmed automated test result: 22 tests passed.**
 
 ## Database
 
-Supabase is used to store saved reports and lead information.
+Token Ledger uses Supabase to store saved reports and related information.
 
-The application uses Supabase REST API for database operations.
+Database operations are handled through the Supabase REST API.
 
 ## Deployment
 
 The application is deployed using Vercel.
+
+Deployment steps:
 
 1. Push the project to GitHub.
 2. Import the repository into Vercel.
@@ -116,27 +133,47 @@ The application is deployed using Vercel.
 
 ## Project Structure
 
-- `src/lib/engine` – Cost calculation engine.
-- `src/lib/intake` – Workload intake and validation.
-- `src/app/api` – API routes for intake, reports, leads and OG images.
-- `src/data/models.ts` – Model pricing data.
-- `supabase/` – Database schema.
-- `tests/` – Application tests.
+```text
+llm-cost-optimizer/
+├── docs/
+│   ├── screenshot-home.png.png
+│   ├── screenshot-report.png.png
+│   └── screenshot-share.png
+├── scripts/
+├── src/
+│   ├── app/
+│   │   └── api/
+│   ├── data/
+│   │   └── models.ts
+│   └── lib/
+│       ├── engine/
+│       └── intake/
+├── supabase/
+├── tests/
+├── PRICING_SOURCES.md
+└── README.md
+```
 
-## Testing
+## Pricing Methodology
 
-The project includes automated tests for pricing data and cost calculation logic.
+- Uses public LLM provider pricing as the basis for cost estimates.
+- Estimates savings from cheaper models, routing, caching, batch processing, and committed capacity.
+- Applies configurable assumptions to optimization calculations.
+- Provider pricing may change over time.
+- Some model prices still require human verification.
 
-Latest confirmed test result: **22 tests passed.**
+Savings are estimates, not guaranteed results. Users should test recommended models against their own workloads before making production changes.
+
+Refer to `PRICING_SOURCES.md` for pricing references and verification status.
 
 ## Future Improvements
 
 - Add more AI model providers.
-- Improve pricing verification and updates.
+- Improve automated pricing verification.
 - Add dashboard analytics.
-- Add downloadable PDF reports.
-- Add detailed cost comparison charts.
+- Support downloadable PDF reports.
+- Add detailed cost comparison visualizations.
 
 ---
 
-**Built as an LLM cost optimization project using Next.js, TypeScript, Supabase and Resend.**
+**Built as an LLM cost optimization project using Next.js, TypeScript, Supabase, and Resend.**
