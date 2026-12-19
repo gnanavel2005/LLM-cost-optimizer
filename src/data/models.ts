@@ -119,7 +119,7 @@ export const MODELS: Model[] = [
     "inputPer1M": 2.5,
     "outputPer1M": 15.0,
     "cacheReadMult": 0.1,
-    "batchDiscount": 0.5,
+    "batchDiscount": 0.0,
     "tiers": {
       "chat": 1,
       "classification": 1,
@@ -131,7 +131,7 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://developers.openai.com/api/docs/pricing",
     "checkedOn": "2026-12-18",
     "verified": false,
-    "note": "Check whether a newer OpenAI flagship replaced it."
+    "note": "Batch API pricing unavailable; cached input is $0.25 per 1M tokens."
   },
   {
     "id": "openai-gpt-5-4-mini",
@@ -218,7 +218,7 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://developers.openai.com/api/docs/pricing",
     "checkedOn": "2026-12-18",
     "verified": false,
-    "note": "Deprecated model; retained for legacy workloads."
+    "note": "Deprecated model; retained for legacy workloads. Cached input is $0.50 per 1M tokens."
   },
   {
     "id": "google-gemini-3-1-pro",
@@ -247,8 +247,8 @@ export const MODELS: Model[] = [
     "provider": "Google",
     "name": "Gemini 3 Flash (preview)",
     "size": "mid",
-    "inputPer1M": 0.5,
-    "outputPer1M": 3.0,
+    "inputPer1M": 0.9,
+    "outputPer1M": 5.4,
     "cacheReadMult": 0.1,
     "batchDiscount": 0.5,
     "tiers": {
@@ -262,7 +262,7 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
     "checkedOn": "2026-12-18",
     "verified": false,
-    "note": "Legacy model; verify current availability before recommending."
+    "note": "Preview model; cached input is $0.09 per 1M tokens."
   },
   {
     "id": "google-gemini-3-1-flash-lite",
@@ -315,7 +315,7 @@ export const MODELS: Model[] = [
     "size": "small",
     "inputPer1M": 0.15,
     "outputPer1M": 0.6,
-    "cacheReadMult": 0.1,
+    "cacheReadMult": 1.0,
     "batchDiscount": 0.5,
     "tiers": {
       "chat": 3,
@@ -327,7 +327,8 @@ export const MODELS: Model[] = [
     },
     "pricingUrl": "https://docs.mistral.ai/models/pricing",
     "checkedOn": "2026-12-18",
-    "verified": false
+    "verified": false,
+    "note": "Cached input price not listed in official pricing; caching savings disabled."
   },
   {
     "id": "deepseek-v4-pro",

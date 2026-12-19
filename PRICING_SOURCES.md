@@ -24,31 +24,32 @@ Every price in `src/data/models.ts` is listed here with the official page it com
 - GPT-5 nano (shutdown): input $0.050 / output $0.400 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-18 (unverified by a human)
 - GPT-4.1 (legacy): input $1.500 / output $6.000 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-18 (unverified by a human)
 - Prompt caching (cache read as multiple of input price): GPT-5.4 0.1x, GPT-5.4 mini 0.1x, GPT-5 mini (shutdown) 0.1x, GPT-5 nano (shutdown) 0.1x, GPT-4.1 (legacy) 0.333333x — https://developers.openai.com/api/docs/pricing — checked 2026-12-18
-- Batch API discount: GPT-5.4 50%, GPT-5.4 mini 50%, GPT-5 mini (shutdown) 50%, GPT-5 nano (shutdown) 50%, GPT-4.1 (legacy) 50% — https://developers.openai.com/api/docs/pricing — checked 2026-12-18
+- Batch API discount: GPT-5.4 0%, GPT-5.4 mini 50%, GPT-5 mini (shutdown) 50%, GPT-5 nano (shutdown) 50%, GPT-4.1 (legacy) 50% — https://developers.openai.com/api/docs/pricing — checked 2026-12-18
 - Notes:
-  - GPT-5.4: Check whether a newer OpenAI flagship replaced it.
+  - GPT-5.4: Batch API pricing unavailable; cached input is $0.25 per 1M tokens.
   - GPT-5 mini (shutdown): Model shut down; retained for historical reference only.
   - GPT-5 nano (shutdown): Model shut down; retained for historical reference only.
-  - GPT-4.1 (legacy): Deprecated model; retained for legacy workloads.
+  - GPT-4.1 (legacy): Deprecated model; retained for legacy workloads. Cached input is $0.50 per 1M tokens.
 
 ## Google
 - Gemini 3.1 Pro (preview): input $2.000 / output $12.000 per 1M tokens — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18 (unverified by a human)
-- Gemini 3 Flash (preview): input $0.500 / output $3.000 per 1M tokens — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18 (unverified by a human)
+- Gemini 3 Flash (preview): input $0.900 / output $5.400 per 1M tokens — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18 (unverified by a human)
 - Gemini 3.1 Flash-Lite: input $0.250 / output $1.500 per 1M tokens — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18 (unverified by a human)
 - Prompt caching (cache read as multiple of input price): Gemini 3.1 Pro (preview) 0.1x, Gemini 3 Flash (preview) 0.1x, Gemini 3.1 Flash-Lite 0.1x — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18
 - Batch API discount: Gemini 3.1 Pro (preview) 50%, Gemini 3 Flash (preview) 50%, Gemini 3.1 Flash-Lite 50% — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18
 - Notes:
   - Gemini 3.1 Pro (preview): Prices double above 200K-token prompts; engine ignores that cliff.
-  - Gemini 3 Flash (preview): Legacy model; verify current availability before recommending.
+  - Gemini 3 Flash (preview): Preview model; cached input is $0.09 per 1M tokens.
   - Gemini 3.1 Flash-Lite: Official pricing: input $0.25, output $1.50, cached input $0.025 (text/image/video); audio input $0.50, cached $0.05.
 
 ## Mistral
 - Mistral Large 4: input $0.700 / output $2.100 per 1M tokens — https://docs.mistral.ai/models/pricing — checked 2026-12-18 (unverified by a human)
 - Mistral Small 4: input $0.150 / output $0.600 per 1M tokens — https://docs.mistral.ai/models/pricing — checked 2026-12-18 (unverified by a human)
-- Prompt caching (cache read as multiple of input price): Mistral Large 4 0.1x, Mistral Small 4 0.1x — https://docs.mistral.ai/models/pricing — checked 2026-12-18
+- Prompt caching (cache read as multiple of input price): Mistral Large 4 0.1x, Mistral Small 4 1.0x — https://docs.mistral.ai/models/pricing — checked 2026-12-18
 - Batch API discount: Mistral Large 4 50%, Mistral Small 4 50% — https://docs.mistral.ai/models/pricing — checked 2026-12-18
 - Notes:
   - Mistral Large 4: Regular rate; launch promos ignored.
+  - Mistral Small 4: Cached input price not listed in official pricing; caching savings disabled.
 
 ## DeepSeek
 - DeepSeek V4 Pro: input $1.320 / output $3.960 per 1M tokens — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18 (unverified by a human)
