@@ -25,14 +25,14 @@ ROWS = [
 ("openai-gpt-5-4-mini","OpenAI","GPT-5.4 mini","mid",0.75,4.50,0.10,0.5,"M",""),
  ("openai-gpt-5-mini","OpenAI","GPT-5 mini (shutdown)","mid",0.25,2.00,0.10,0.5,"M","Model shut down; retained for historical reference only."),
  ("openai-gpt-5-nano","OpenAI","GPT-5 nano (shutdown)","small",0.05,0.40,0.10,0.5,"S","Model shut down; retained for historical reference only."),
- ("openai-gpt-4-1","OpenAI","GPT-4.1 (legacy)","mid",2.00,8.00,0.25,0.5,"M","Included so teams still on GPT-4-class models can select it."),
+ ("openai-gpt-4-1","OpenAI","GPT-4.1 (legacy)","mid",1.50,6.00,0.333333,0.5,"M","Deprecated model; retained for legacy workloads."),
  ("google-gemini-3-1-pro","Google","Gemini 3.1 Pro (preview)","flagship",2.00,12.00,0.10,0.5,"F","Prices double above 200K-token prompts; engine ignores that cliff."),
- ("google-gemini-3-flash","Google","Gemini 3 Flash (preview)","mid",0.50,3.00,0.10,0.5,"M","Official pricing: input $0.50, output $3.00, cached input $0.05."),
+ ("google-gemini-3-flash","Google","Gemini 3 Flash (preview)","mid",0.50,3.00,0.10,0.5,"M","Legacy model; verify current availability before recommending."),
  ("google-gemini-3-1-flash-lite","Google","Gemini 3.1 Flash-Lite","small",0.25,1.50,0.10,0.5,"S","Official pricing: input $0.25, output $1.50, cached input $0.025 (text/image/video); audio input $0.50, cached $0.05."),
  ("mistral-large-4","Mistral","Mistral Large 4","flagship",0.70,2.10,0.10,0.5,"F","Regular rate; launch promos ignored."),
- ("mistral-small-4","Mistral","Mistral Small 4","small",0.15,0.60,0.10,0.5,"S",""),
- ("deepseek-v4-pro","DeepSeek","DeepSeek V4 Pro","flagship",1.32,3.96,0.044,0.0,"F","Official peak pricing; cache miss input $1.32, cache hit $0.044, output $3.96."),
-("deepseek-flash","DeepSeek","DeepSeek V4.1 Flash","mid",0.30,1.20,0.006,0.0,"M","Official peak pricing; cache miss input $0.30, cache hit $0.006, output $1.20."),
+ ("mistral-small-4","Mistral","Mistral Small 4","small",0.15,0.60,0.1,0.5,"S",""),
+("deepseek-v4-pro","DeepSeek","DeepSeek V4 Pro","flagship",1.32,3.96,0.033333,0.0,"F","Official peak pricing; cache miss input $1.32, cache hit $0.044, output $3.96."),
+("deepseek-flash","DeepSeek","DeepSeek V4.1 Flash","mid",0.30,1.20,0.02,0.0,"M","Official peak pricing; cache miss input $0.30, cache hit $0.006, output $1.20."),
  ("groq-gpt-oss-120b","Groq (open-weight)","gpt-oss-120b on Groq","flagship",0.33,0.71,0.515,0.5,"F","Open-weight model hosted by Groq."),
 ]
 
@@ -98,7 +98,7 @@ for m in models:
     tl.append(f"| {m['name']} | {m['size']} | "+" | ".join(str(m['tiers'][t]) for t in TASKS)+" |")
 tl += ["","## Where I had to use judgment",
  "- Tiers are uniform per size class. That is a simplification: some mid models beat older flagships on specific tasks. Run your own eval before acting on a recommendation.",
- "- GPT-4.1 is shown as mid because newer OpenAI flagships replaced it.",
+"- GPT-4.1 is shown as mid as a judgment-based legacy placement; it should not be treated as equivalent to current frontier models.",
  "- Open-weight models on Groq are tiered by parameter count and published leaderboard rank, not by Groq itself.",""]
 (ROOT/"MODEL_TIERS.md").write_text("\n".join(tl))
 print(len(models),"models written")

@@ -6,7 +6,7 @@ Token Ledger analyzes an LLM workload and generates a line-by-line cost report, 
 
 ## Live Demo
 
-**Live Website:** https://llm-cost-optimizer-ndifh3kmh-gnanavel2005.vercel.app/
+**Live Website:** https://llm-cost-optimizer-orcin.vercel.app/
 
 **Sample Cost Report:** https://llm-cost-optimizer-ndifh3kmh-gnanavel2005.vercel.app/r/l07om7v2
 
@@ -25,7 +25,7 @@ Token Ledger analyzes an LLM workload and generates a line-by-line cost report, 
 ## Features
 
 - LLM workload cost estimation.
-- Manual workload entry (AI-assisted intake currently disabled on the live deployment).
+- Manual workload entry and AI-assisted workload intake.
 - Model cost comparison and optimization suggestions.
 - Monthly and annual savings estimates.
 - Report generation and sharing.

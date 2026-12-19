@@ -41,5 +41,5 @@ A user who says **must stay frontier** is only offered tier 1, **good enough** t
 
 ## Where I had to use judgment
 - Tiers are uniform per size class. That is a simplification: some mid models beat older flagships on specific tasks. Run your own eval before acting on a recommendation.
-- GPT-4.1 is shown as mid because newer OpenAI flagships replaced it.
+- GPT-4.1 is shown as mid as a judgment-based legacy placement; it should not be treated as equivalent to current frontier models.
 - Open-weight models on Groq are tiered by parameter count and published leaderboard rank, not by Groq itself.

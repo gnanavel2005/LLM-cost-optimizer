@@ -203,9 +203,9 @@ export const MODELS: Model[] = [
     "provider": "OpenAI",
     "name": "GPT-4.1 (legacy)",
     "size": "mid",
-    "inputPer1M": 2.0,
-    "outputPer1M": 8.0,
-    "cacheReadMult": 0.25,
+    "inputPer1M": 1.5,
+    "outputPer1M": 6.0,
+    "cacheReadMult": 0.333333,
     "batchDiscount": 0.5,
     "tiers": {
       "chat": 2,
@@ -218,7 +218,7 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://developers.openai.com/api/docs/pricing",
     "checkedOn": "2026-12-18",
     "verified": false,
-    "note": "Included so teams still on GPT-4-class models can select it."
+    "note": "Deprecated model; retained for legacy workloads."
   },
   {
     "id": "google-gemini-3-1-pro",
@@ -262,7 +262,7 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
     "checkedOn": "2026-12-18",
     "verified": false,
-    "note": "Official pricing: input $0.50, output $3.00, cached input $0.05."
+    "note": "Legacy model; verify current availability before recommending."
   },
   {
     "id": "google-gemini-3-1-flash-lite",
@@ -336,7 +336,7 @@ export const MODELS: Model[] = [
     "size": "flagship",
     "inputPer1M": 1.32,
     "outputPer1M": 3.96,
-    "cacheReadMult": 0.044,
+    "cacheReadMult": 0.033333,
     "batchDiscount": 0.0,
     "tiers": {
       "chat": 1,
@@ -358,7 +358,7 @@ export const MODELS: Model[] = [
     "size": "mid",
     "inputPer1M": 0.3,
     "outputPer1M": 1.2,
-    "cacheReadMult": 0.006,
+    "cacheReadMult": 0.02,
     "batchDiscount": 0.0,
     "tiers": {
       "chat": 2,

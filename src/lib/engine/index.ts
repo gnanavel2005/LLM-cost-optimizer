@@ -44,7 +44,14 @@ function perRequest(m: Model, line: WorkloadLine, plan: Plan): number {
   const inputCost =
     ((line.inputTokens - cachedTokens) + cachedTokens * m.cacheReadMult) * m.inputPer1M;
   let cost = (inputCost + line.outputTokens * m.outputPer1M) / 1e6;
-  if (plan.batch) cost *= 1 - line.batchableShare * m.batchDiscount;
+  if (plan.batch) {
+  const batchDiscount =
+    m.provider === "Groq (open-weight)" && plan.cache
+      ? 0
+      : m.batchDiscount;
+
+  cost *= 1 - line.batchableShare * batchDiscount;
+}
   return cost;
 }
 

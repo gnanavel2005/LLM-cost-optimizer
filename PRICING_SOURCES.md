@@ -22,14 +22,14 @@ Every price in `src/data/models.ts` is listed here with the official page it com
 - GPT-5.4 mini: input $0.750 / output $4.500 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-18 (unverified by a human)
 - GPT-5 mini (shutdown): input $0.250 / output $2.000 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-18 (unverified by a human)
 - GPT-5 nano (shutdown): input $0.050 / output $0.400 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-18 (unverified by a human)
-- GPT-4.1 (legacy): input $2.000 / output $8.000 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-18 (unverified by a human)
-- Prompt caching (cache read as multiple of input price): GPT-5.4 0.1x, GPT-5.4 mini 0.1x, GPT-5 mini (shutdown) 0.1x, GPT-5 nano (shutdown) 0.1x, GPT-4.1 (legacy) 0.25x — https://developers.openai.com/api/docs/pricing — checked 2026-12-18
+- GPT-4.1 (legacy): input $1.500 / output $6.000 per 1M tokens — https://developers.openai.com/api/docs/pricing — checked 2026-12-18 (unverified by a human)
+- Prompt caching (cache read as multiple of input price): GPT-5.4 0.1x, GPT-5.4 mini 0.1x, GPT-5 mini (shutdown) 0.1x, GPT-5 nano (shutdown) 0.1x, GPT-4.1 (legacy) 0.333333x — https://developers.openai.com/api/docs/pricing — checked 2026-12-18
 - Batch API discount: GPT-5.4 50%, GPT-5.4 mini 50%, GPT-5 mini (shutdown) 50%, GPT-5 nano (shutdown) 50%, GPT-4.1 (legacy) 50% — https://developers.openai.com/api/docs/pricing — checked 2026-12-18
 - Notes:
   - GPT-5.4: Check whether a newer OpenAI flagship replaced it.
   - GPT-5 mini (shutdown): Model shut down; retained for historical reference only.
   - GPT-5 nano (shutdown): Model shut down; retained for historical reference only.
-  - GPT-4.1 (legacy): Included so teams still on GPT-4-class models can select it.
+  - GPT-4.1 (legacy): Deprecated model; retained for legacy workloads.
 
 ## Google
 - Gemini 3.1 Pro (preview): input $2.000 / output $12.000 per 1M tokens — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18 (unverified by a human)
@@ -39,7 +39,7 @@ Every price in `src/data/models.ts` is listed here with the official page it com
 - Batch API discount: Gemini 3.1 Pro (preview) 50%, Gemini 3 Flash (preview) 50%, Gemini 3.1 Flash-Lite 50% — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18
 - Notes:
   - Gemini 3.1 Pro (preview): Prices double above 200K-token prompts; engine ignores that cliff.
-  - Gemini 3 Flash (preview): Official pricing: input $0.50, output $3.00, cached input $0.05.
+  - Gemini 3 Flash (preview): Legacy model; verify current availability before recommending.
   - Gemini 3.1 Flash-Lite: Official pricing: input $0.25, output $1.50, cached input $0.025 (text/image/video); audio input $0.50, cached $0.05.
 
 ## Mistral
@@ -53,7 +53,7 @@ Every price in `src/data/models.ts` is listed here with the official page it com
 ## DeepSeek
 - DeepSeek V4 Pro: input $1.320 / output $3.960 per 1M tokens — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18 (unverified by a human)
 - DeepSeek V4.1 Flash: input $0.300 / output $1.200 per 1M tokens — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18 (unverified by a human)
-- Prompt caching (cache read as multiple of input price): DeepSeek V4 Pro 0.044x, DeepSeek V4.1 Flash 0.006x — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18
+- Prompt caching (cache read as multiple of input price): DeepSeek V4 Pro 0.033333x, DeepSeek V4.1 Flash 0.02x — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18
 - Batch API discount: DeepSeek V4 Pro 0%, DeepSeek V4.1 Flash 0% — https://api-docs.deepseek.com/quick_start/pricing — checked 2026-12-18
 - Notes:
   - DeepSeek V4 Pro: Official peak pricing; cache miss input $1.32, cache hit $0.044, output $3.96.
