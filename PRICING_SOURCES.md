@@ -33,13 +33,13 @@ Every price in `src/data/models.ts` is listed here with the official page it com
 
 ## Google
 - Gemini 3.1 Pro (preview): input $2.000 / output $12.000 per 1M tokens — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18 (unverified by a human)
-- Gemini 3 Flash (preview): input $0.900 / output $5.400 per 1M tokens — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18 (unverified by a human)
+- Gemini 3 Flash (preview): input $0.500 / output $3.000 per 1M tokens — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18 (unverified by a human)
 - Gemini 3.1 Flash-Lite: input $0.250 / output $1.500 per 1M tokens — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18 (unverified by a human)
 - Prompt caching (cache read as multiple of input price): Gemini 3.1 Pro (preview) 0.1x, Gemini 3 Flash (preview) 0.1x, Gemini 3.1 Flash-Lite 0.1x — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18
 - Batch API discount: Gemini 3.1 Pro (preview) 50%, Gemini 3 Flash (preview) 50%, Gemini 3.1 Flash-Lite 50% — https://ai.google.dev/gemini-api/docs/pricing — checked 2026-12-18
 - Notes:
   - Gemini 3.1 Pro (preview): Prices double above 200K-token prompts; engine ignores that cliff.
-  - Gemini 3 Flash (preview): Preview model; cached input is $0.09 per 1M tokens.
+  - Gemini 3 Flash (preview): Standard-tier pricing; cached input is $0.05 per 1M tokens.
   - Gemini 3.1 Flash-Lite: Official pricing: input $0.25, output $1.50, cached input $0.025 (text/image/video); audio input $0.50, cached $0.05.
 
 ## Mistral

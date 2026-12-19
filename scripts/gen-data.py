@@ -27,7 +27,7 @@ ROWS = [
  ("openai-gpt-5-nano","OpenAI","GPT-5 nano (shutdown)","small",0.05,0.40,0.10,0.5,"S","Model shut down; retained for historical reference only."),
  ("openai-gpt-4-1","OpenAI","GPT-4.1 (legacy)","mid",1.50,6.00,0.333333,0.5,"M","Deprecated model; retained for legacy workloads. Cached input is $0.50 per 1M tokens."),
  ("google-gemini-3-1-pro","Google","Gemini 3.1 Pro (preview)","flagship",2.00,12.00,0.10,0.5,"F","Prices double above 200K-token prompts; engine ignores that cliff."),
- ("google-gemini-3-flash","Google","Gemini 3 Flash (preview)","mid",0.90,5.40,0.10,0.5,"M","Preview model; cached input is $0.09 per 1M tokens."),
+ ("google-gemini-3-flash","Google","Gemini 3 Flash (preview)","mid",0.50,3.00,0.10,0.5,"M","Standard-tier pricing; cached input is $0.05 per 1M tokens."),
  ("google-gemini-3-1-flash-lite","Google","Gemini 3.1 Flash-Lite","small",0.25,1.50,0.10,0.5,"S","Official pricing: input $0.25, output $1.50, cached input $0.025 (text/image/video); audio input $0.50, cached $0.05."),
  ("mistral-large-4","Mistral","Mistral Large 4","flagship",0.70,2.10,0.10,0.5,"F","Regular rate; launch promos ignored."),
  ("mistral-small-4","Mistral","Mistral Small 4","small",0.15,0.60,1.0,0.5,"S","Cached input price not listed in official pricing; caching savings disabled."),

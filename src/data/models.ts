@@ -247,8 +247,8 @@ export const MODELS: Model[] = [
     "provider": "Google",
     "name": "Gemini 3 Flash (preview)",
     "size": "mid",
-    "inputPer1M": 0.9,
-    "outputPer1M": 5.4,
+    "inputPer1M": 0.5,
+    "outputPer1M": 3.0,
     "cacheReadMult": 0.1,
     "batchDiscount": 0.5,
     "tiers": {
@@ -262,7 +262,7 @@ export const MODELS: Model[] = [
     "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
     "checkedOn": "2026-12-18",
     "verified": false,
-    "note": "Preview model; cached input is $0.09 per 1M tokens."
+    "note": "Standard-tier pricing; cached input is $0.05 per 1M tokens."
   },
   {
     "id": "google-gemini-3-1-flash-lite",
